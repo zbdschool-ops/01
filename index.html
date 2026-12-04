@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <script id="separate-progress">/* Окремий прогрес для кожної адреси */(function(){var p=location.pathname.replace(/index\.html$/,"")+"::";try{var S=Storage.prototype;["getItem","setItem","removeItem"].forEach(function(m){var f=S[m];S[m]=function(k){var a=[].slice.call(arguments);if(this===window.localStorage)a[0]=p+k;return f.apply(this,a);};});}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Тренажер «Навігатор ризиків» — § 1. Безпека, небезпека і ризики</title>
+<title>🧭 § 1. Безпека, небезпека і ризики — § 1. Безпека, небезпека і ризики</title>
 <script src="html2canvas.min.js"></script>
 <style>
 :root {
@@ -521,7 +521,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <div class="toast-container" id="toastContainer"></div>
 <header class="header">
 <div class="header-content">
-<h1 id="headerTitle">🎯 Тренажер «Навігатор ризиків»</h1>
+<h1 id="headerTitle">🧭 § 1. Безпека, небезпека і ризики»</h1>
 <div class="header-buttons">
 <button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button>
 <button class="btn btn-secondary" onclick="showProgressModal()">📊 Прогрес</button>
@@ -2265,7 +2265,7 @@ if (el) el.classList.add('hidden');
 function goToMainPage() {
 hideAllPages();
 document.getElementById('mainPage').classList.remove('hidden');
-document.getElementById('headerTitle').textContent = '🎯 Тренажер «Навігатор ризиків»';
+document.getElementById('headerTitle').textContent = '🧭 § 1. Безпека, небезпека і ризики';
 state.currentStep = 0;
 updateLiveProgress();
 saveProgress();
@@ -2276,7 +2276,7 @@ hideAllPages();
 const page = document.getElementById('step' + n + 'Page');
 if (!page) { goToMainPage(); return; }
 page.classList.remove('hidden');
-document.getElementById('headerTitle').textContent = HEADER_TITLES[n] || '🎯 Тренажер «Навігатор ризиків»';
+document.getElementById('headerTitle').textContent = HEADER_TITLES[n] || '🧭 § 1. Безпека, небезпека і ризики';
 state.currentStep = n;
 if (SCREENS[n]) showScreen(n, SCREENS[n][0], true);
 if (n === 6) updateStep6Display();
