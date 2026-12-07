@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <script id="separate-progress">/* Окремий прогрес для кожної адреси */(function(){var p=location.pathname.replace(/index\.html$/,"")+"::";try{var S=Storage.prototype;["getItem","setItem","removeItem"].forEach(function(m){var f=S[m];S[m]=function(k){var a=[].slice.call(arguments);if(this===window.localStorage)a[0]=p+k;return f.apply(this,a);};});}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>🧭 § 1. Безпека, небезпека і ризики — § 1. Безпека, небезпека і ризики</title>
+<title>🧭 § 1. Безпека, небезпека і ризики</title>
 <script src="html2canvas.min.js"></script>
 <style>
 :root {
@@ -640,7 +640,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <div id="s1Task2Feedback" class="feedback" style="display:none;"></div>
 <div class="navigation">
 <button class="btn btn-secondary" onclick="showScreen(1,'s1Task1')">← Назад</button>
-<button class="btn btn-primary" onclick="checkS1Task2()">Вибери варіант і дізнайся наслідки →</button>
+<button class="btn btn-primary" onclick="checkS1Task2()">Вибери варіант →</button>
 <button class="btn btn-warning" onclick="retryS1Task2()">🔄 Спробувати ще раз</button>
 <button class="btn btn-success" onclick="showScreen(1,'s1Result')">Далі: Наслідки рішення →</button>
 </div>
@@ -760,6 +760,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <div class="navigation">
 <button class="btn btn-secondary" onclick="showScreen(2,'s2Safety')">← Назад</button>
 <button class="btn btn-primary" onclick="showScreen(2,'s2Physical')">Дослідити складові →</button>
+<button class="btn btn-success" onclick="showScreen(2,'s2Match')">Перейти до вправ →</button>
 </div>
 </section>
 <section class="card hidden" id="s2Physical">
@@ -807,7 +808,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 </div>
 <div id="s2PsychFeedback" class="feedback" style="display:none;"></div>
 <div class="navigation">
-<button class="btn btn-secondary" onclick="showScreen(2,'s2Physical')">← Назад</button>
+<button class="btn btn-secondary" onclick="showScreen(2,'s2Space')">← Безпечний простір</button>
 <button class="btn btn-primary" onclick="checkS2Situation('psych')">✓ Перевірити</button>
 <button class="btn btn-warning" onclick="retryS2Situation('psych')">🔄 Спробувати ще раз</button>
 <button class="btn btn-success" onclick="showScreen(2,'s2Social')">Далі →</button>
@@ -833,7 +834,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <div id="s2SocialFeedback" class="feedback" style="display:none;"></div>
 <div id="s2SocialExplain" class="feedback feedback-info" style="display:none;">💡 <strong>Пояснення:</strong> підтримка та включення допомагають створити дружнє та безпечне середовище.</div>
 <div class="navigation">
-<button class="btn btn-secondary" onclick="showScreen(2,'s2Psych')">← Назад</button>
+<button class="btn btn-secondary" onclick="showScreen(2,'s2Space')">← Безпечний простір</button>
 <button class="btn btn-primary" onclick="checkS2Situation('social')">✓ Перевірити</button>
 <button class="btn btn-warning" onclick="retryS2Situation('social')">🔄 Спробувати ще раз</button>
 <button class="btn btn-secondary" onclick="toggleExplain('s2SocialExplain')">💡 Пояснення</button>
@@ -860,7 +861,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <div id="s2DigitalFeedback" class="feedback" style="display:none;"></div>
 <div id="s2DigitalExplain" class="feedback feedback-info" style="display:none;">💡 <strong>Пояснення:</strong> це схоже на фішинг. Не переходь за підозрілими посиланнями й нікому не надсилай паролі. Якщо сумніваєшся — перевір акаунт самостійно через офіційний застосунок.</div>
 <div class="navigation">
-<button class="btn btn-secondary" onclick="showScreen(2,'s2Social')">← Назад</button>
+<button class="btn btn-secondary" onclick="showScreen(2,'s2Space')">← Безпечний простір</button>
 <button class="btn btn-primary" onclick="checkS2Situation('digital')">✓ Перевірити</button>
 <button class="btn btn-warning" onclick="retryS2Situation('digital')">🔄 Спробувати ще раз</button>
 <button class="btn btn-secondary" onclick="toggleExplain('s2DigitalExplain')">💡 Пояснення</button>
@@ -887,7 +888,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <div id="s2InnerFeedback" class="feedback" style="display:none;"></div>
 <div id="s2InnerExplain" class="feedback feedback-info" style="display:none;">💡 <strong>Пояснення:</strong> помилки — це частина навчання. Аналіз помилок і повторна спроба допомагають зростати, а самокритика чи звинувачення — ні.</div>
 <div class="navigation">
-<button class="btn btn-secondary" onclick="showScreen(2,'s2Digital')">← Назад</button>
+<button class="btn btn-secondary" onclick="showScreen(2,'s2Space')">← Безпечний простір</button>
 <button class="btn btn-primary" onclick="checkS2Situation('inner')">✓ Перевірити</button>
 <button class="btn btn-warning" onclick="retryS2Situation('inner')">🔄 Спробувати ще раз</button>
 <button class="btn btn-secondary" onclick="toggleExplain('s2InnerExplain')">💡 Пояснення</button>
@@ -1193,7 +1194,7 @@ body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; ba
 <button class="btn btn-secondary" onclick="showScreen(3,'s3Practice')">← Назад</button>
 <button class="btn btn-primary" onclick="checkS3Reduce()">Перевірити</button>
 <button class="btn btn-warning" onclick="retryS3Reduce()">🔄 Спробувати ще раз</button>
-<button class="btn btn-success" onclick="showScreen(3,'s3OneDanger')">Далі: Одна небезпека — різні ризики →</button>
+<button class="btn btn-success" onclick="showScreen(3,'s3OneDanger')">Далі →</button>
 </div>
 </section>
 <section class="card hidden" id="s3OneDanger">
